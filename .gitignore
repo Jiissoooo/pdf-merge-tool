@@ -1,0 +1,14 @@
+# 不提交的内容
+__pycache__/
+*.pyc
+*.pyo
+build/
+*.spec
+.venv/
+.venv-*/
+dist/
+tools/_testdata/
+tools/_shots/
+*.tmp
+.DS_Store
+Thumbs.db
