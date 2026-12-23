@@ -11,7 +11,7 @@
 
 ## 下载
 
-- 单文件版：[Releases](../../releases) 里的 `PDF合并工具.exe`（约 33 MB，免安装；把 PDF 拖进窗口即可添加）。
+- 单文件版：[Releases](https://github.com/Jiissoooo/pdf-merge-tool/releases/tag/v1.0) 里的 `PDF-Merge-Tool.exe`（约 33 MB，免安装；把 PDF 拖进窗口即可添加）。
 - 也可以从源码运行（见下）。
 
 ## 功能
